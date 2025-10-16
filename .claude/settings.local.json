@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:theautonomy.github.io)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
